@@ -36,7 +36,7 @@ export default function LocationSection() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/assets/images/ecosystem/IMG_7008.jpg"
+          src="/assets/images/ecosystem/BCA2FEF5-18B6-4EB5-8D3C-63F542174F17.PNG"
           alt="Aerial location view"
           className="h-full w-full object-cover"
         />

@@ -28,7 +28,7 @@ export default function VisionSection() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/assets/images/amenities/IMG_6778.PNG"
+          src="/assets/images/cabins/IMG_6777.jpg"
           alt="Resort grounds"
           className="h-full w-full object-cover"
         />
