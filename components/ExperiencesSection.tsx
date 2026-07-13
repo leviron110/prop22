@@ -12,7 +12,7 @@ const experiences = [
     title: 'Luxury Suites & Villas',
     description:
       'Intelligent A-Frame cabins — 200 sq ft of considered design. Dark metal roofs, warm wooden siding, and floor-to-ceiling glass that frames the forest like a living painting.',
-    image: '/assets/images/cabins/IMG_6777.jpg',
+    image: '/assets/images/cabins/F2DACAF6-B35A-4147-AE6B-BA42CA7F6AF3.PNG',
     icon: Bed,
   },
   {
